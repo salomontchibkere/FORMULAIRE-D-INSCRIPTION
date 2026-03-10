@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Mon Blog Personnel</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#333;
+color:red;
+padding:20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+header img{
+width:70px;
+height:70px;
+border-radius:50%;
+}
+
+.tagline{
+font-size:14px;
+color:#ddd;
+}
+
+nav{
+background:#555;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin-right:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container{
+display:flex;
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+main{
+flex:3;
+margin-right:20px;
+}
+
+article{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:6px;
+}
+
+article img{
+width:100%;
+margin:10px 0;
+border-radius:5px;
+}
+
+.meta{
+font-size:12px;
+color:gray;
+margin-bottom:10px;
+}
+
+.tags span{
+background:#eee;
+padding:5px 8px;
+margin-right:5px;
+border-radius:4px;
+font-size:12px;
+}
+
+.sidebar{
+flex:1;
+}
+
+.widget{
+background:white;
+padding:15px;
+margin-bottom:20px;
+border-radius:6px;
+}
+
+.newsletter input{
+width:100%;
+padding:8px;
+margin-bottom:10px;
+}
+
+.newsletter button{
+padding:8px;
+width:100%;
+background:#333;
+color:white;
+border:none;
+}
+
+.comment{
+border-top:1px solid #eee;
+padding-top:10px;
+margin-top:10px;
+font-size:14px;
+}
+
+.pagination{
+display:flex;
+justify-content:space-between;
+padding:20px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+.social a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>Le Blog de Marc</h1>
+<div class="tagline">Tech • Voyage • Cuisine • Pensées personnelles</div>
+</div>
+<img src="https://picsum.photos/100" alt="Auteur">
+</header>
+
+<nav>
+<a href="#">Tech</a>
+<a href="#">Voyage</a>
+<a href="#">Cuisine</a>
+<a href="#">Personnel</a>
+</nav>
+
+<div class="container">
+
+<main>
+
+<article>
+<h2>Les tendances Tech à suivre en 2026</h2>
+<div class="meta">Publié le 9 mars 2026 • Auteur : Marc</div>
+
+<img src="https://picsum.photos/800/400?1">
+<img src="https://picsum.photos/800/400?2">
+<a href="https://propentatech.com">propentatech</a>
+<img src="https://propentatech.com" alt="">
+
+<p>
+La technologie évolue rapidement. En 2026, plusieurs domaines deviennent
+particulièrement importants : l’intelligence artificielle, les appareils
+connectés et les plateformes cloud. Les développeurs utilisent de plus
+en plus d’outils automatisés pour améliorer la productivité.
+</p>
+
+<p>
+Les entreprises investissent aussi massivement dans la cybersécurité,
+car les données deviennent un élément central de toutes les activités
+numériques. Comprendre ces tendances permet de rester compétitif.
+</p>
+
+<div class="tags">
+<span>Tech</span>
+<span>Innovation</span>
+<span>IA</span>
+</div>
+
+<h4>Commentaires</h4>
+<div class="comment">
+<strong>Julie :</strong> Article très intéressant, merci pour l’analyse !
+</div>
+<div class="comment">
+<strong>Thomas :</strong> J’aimerais en savoir plus sur l’IA dans le futur.
+</div>
+
+</article>
+
+
+<article>
+<h2>Mon voyage inoubliable en Islande</h2>
+<div class="meta">Publié le 2 mars 2026 • Auteur : Marc</div>
+
+<img src="https://picsum.photos/800/400?3">
+<img src="https://picsum.photos/800/400?4">
+
+<p>
+L’Islande est un pays spectaculaire. Entre les volcans, les glaciers
+et les cascades immenses, chaque paysage semble irréel.
+</p>
+
+<p>
+Pendant mon voyage, j’ai exploré Reykjavik, conduit sur la célèbre
+route circulaire et observé les aurores boréales. C’est une expérience
+que je recommande à tous les amateurs d’aventure et de nature.
+</p>
+
+<div class="tags">
+<span>Voyage</span>
+<span>Islande</span>
+<span>Aventure</span>
+</div>
+
+<h4>Commentaires</h4>
+<div class="comment">
+<strong>Anna :</strong> Les photos donnent vraiment envie de visiter !
+</div>
+<div class="comment">
+<strong>Lucas :</strong> L’Islande est sur ma liste maintenant.
+</div>
+
+</article>
+
+
+<article>
+<h2>Recette facile : pâtes crémeuses aux champignons</h2>
+<div class="meta">Publié le 20 février 2026 • Auteur : Marc</div>
+
+<img src="https://picsum.photos/800/400?5">
+<img src="https://picsum.photos/800/400?6">
+
+<p>
+Si vous cherchez un plat simple et délicieux, cette recette de pâtes
+crémeuses aux champignons est parfaite. Elle ne nécessite que quelques
+ingrédients : pâtes, crème, champignons, ail et parmesan.
+</p>
+
+<p>
+Faites revenir l’ail et les champignons dans une poêle, ajoutez la crème
+et mélangez avec les pâtes cuites. Terminez avec du parmesan et un peu
+de persil frais. Rapide, simple et délicieux.
+</p>
+
+<div class="tags">
+<span>Cuisine</span>
+<span>Recette</span>
+<span>Pâtes</span>
+</div>
+
+<h4>Commentaires</h4>
+<div class="comment">
+<strong>Sophie :</strong> Je viens d’essayer, c’était super bon !
+</div>
+<div class="comment">
+<strong>Marc :</strong> Merci pour la recette 👍
+</div>
+
+</article>
+
+<div class="pagination">
+<a href="#">← Précédent</a>
+<a href="#">Suivant →</a>
+</div>
+
+</main>
+
+
+<aside class="sidebar">
+
+<div class="widget">
+<h3>À propos de l’auteur</h3>
+<p>
+Je m'appelle Marc. Passionné de technologie, de voyages et de cuisine.
+Ce blog est un espace où je partage mes expériences et mes découvertes.
+</p>
+</div>
+
+<div class="widget">
+<h3>Derniers articles</h3>
+<ul>
+<li>Tendances Tech 2026</li>
+<li>Voyage en Islande</li>
+<li>Pâtes crémeuses aux champignons</li>
+</ul>
+</div>
+
+<div class="widget">
+<h3>Tags populaires</h3>
+<p>Tech • Voyage • Cuisine • IA • Aventure • Recettes</p>
+</div>
+
+<div class="widget newsletter">
+<h3>Newsletter</h3>
+<p>Recevez les nouveaux articles par email :</p>
+<input type="email" placeholder="Votre email">
+<button>S'abonner</button>
+</div>
+
+</aside>
+
+</div>
+
+
+<footer>
+
+<p>© 2026 - Le Blog de Marc</p>
+<p>Mentions légales | Politique de confidentialité</p>
+
+<div class="social">
+<a href="#">Facebook</a>
+<a href="#">Twitter</a>
+<a href="#">Instagram</a>
+</div>
+
+</footer>
+
+</body>
+</html>

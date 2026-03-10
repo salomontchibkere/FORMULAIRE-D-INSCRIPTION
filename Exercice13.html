@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Formulaire de contact</title>
+</head>
+
+<body>
+
+<h1>Formulaire de contact</h1>
+
+<form>
+
+<fieldset>
+<legend>Informations personnelles</legend>
+
+<label>Nom :</label><br>
+<input type="text" name="nom" required><br><br>
+
+<label>Email :</label><br>
+<input type="email" name="email" required><br><br>
+
+<label>Téléphone :</label><br>
+<input type="tel" name="telephone"><br><br>
+
+<label>Entreprise :</label><br>
+<input type="text" name="entreprise"><br><br>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Détails du message</legend>
+
+<label>Objet du message :</label><br>
+<select name="objet" required>
+<option value="">Choisir un objet</option>
+<option>Demande d'information</option>
+<option>Support technique</option>
+<option>Partenariat</option>
+<option>Réclamation</option>
+<option>Autre</option>
+</select>
+
+<br><br>
+
+<label>Message :</label><br>
+<textarea name="message" rows="5" required></textarea>
+
+<br><br>
+
+<p>Niveau d'urgence :</p>
+<input type="radio" name="urgence" value="normal" required> Normal<br>
+<input type="radio" name="urgence" value="urgent"> Urgent<br>
+<input type="radio" name="urgence" value="tres_urgent"> Très urgent
+
+<br><br>
+
+<p>Préférence de contact :</p>
+<input type="checkbox" name="contact_email"> Email<br>
+<input type="checkbox" name="contact_tel"> Téléphone<br>
+<input type="checkbox" name="contact_sms"> SMS
+
+<br><br>
+
+<label>Joindre un fichier :</label><br>
+<input type="file" name="fichier">
+
+<br><br>
+
+<label>Date souhaitée pour rappel :</label><br>
+<input type="date" name="date_rappel">
+
+<br><br>
+
+<label>Heure de disponibilité :</label><br>
+<input type="time" name="heure_disponible">
+
+</fieldset>
+
+<br><br>
+
+<input type="submit" value="Envoyer">
+<input type="reset" value="Effacer">
+
+</form>
+
+</body>
+</html>

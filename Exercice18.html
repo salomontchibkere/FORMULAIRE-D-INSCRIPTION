@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<title>Fiche Produit - Ordinateur Portable</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+background:#eee;
+padding:10px 20px;
+}
+
+.breadcrumb a{
+text-decoration:none;
+color:#0077cc;
+}
+
+/* CONTAINER */
+
+.container{
+display:flex;
+gap:30px;
+padding:30px;
+}
+
+/* GALERIE */
+
+.gallery{
+flex:1;
+}
+
+.gallery img{
+width:100%;
+margin-bottom:10px;
+}
+
+.caption{
+font-size:13px;
+color:#555;
+}
+
+/* INFOS PRODUIT */
+
+.product-info{
+flex:1;
+background:white;
+padding:20px;
+}
+
+.price{
+color:green;
+font-size:22px;
+}
+
+.stock{
+color:blue;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th, table td{
+border:1px solid #ddd;
+padding:10px;
+}
+
+/* FORM */
+
+.purchase{
+margin-top:20px;
+}
+
+.purchase input, .purchase select{
+padding:8px;
+margin-bottom:10px;
+width:100%;
+}
+
+.purchase button{
+padding:10px;
+background:#0077cc;
+color:white;
+border:none;
+width:100%;
+}
+
+/* TABS */
+
+.tabs{
+padding:30px;
+background:white;
+}
+
+.tabs a{
+margin-right:20px;
+text-decoration:none;
+color:#0077cc;
+}
+
+/* AVIS */
+
+.reviews{
+padding:30px;
+background:#fafafa;
+}
+
+.review{
+background:white;
+padding:15px;
+margin-bottom:10px;
+}
+
+/* PRODUITS SIMILAIRES */
+
+.similar{
+padding:30px;
+background:white;
+}
+
+.product-list{
+display:flex;
+gap:20px;
+}
+
+.product-card{
+background:#f0f0f0;
+padding:15px;
+flex:1;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- BREADCRUMB -->
+
+<div class="breadcrumb">
+
+<a href="#">Accueil</a> >
+<a href="#">Ordinateurs</a> >
+<span>Ordinateur Portable Pro X</span>
+
+</div>
+
+
+<div class="container">
+
+<!-- GALERIE -->
+
+<div class="gallery">
+
+<img src="sal2.jpg">
+<p class="caption">Vue avant du produit</p>
+
+<img src="https://picsum.photos/400?2">
+<p class="caption">Vue clavier</p>
+
+<img src="https://picsum.photos/400?3">
+<p class="caption">Vue côté</p>
+
+<img src="https://picsum.photos/400?4">
+<p class="caption">Vue écran</p>
+
+</div>
+
+<!-- INFORMATIONS PRODUIT -->
+
+<div class="product-info">
+
+<h1>Ordinateur Portable Pro X</h1>
+
+<p class="price">Prix : 899 €</p>
+
+<p>Référence : PRX-2026</p>
+
+<p class="stock">Disponibilité : En stock</p>
+
+<!-- TABLE CARACTERISTIQUES -->
+
+<h3>Caractéristiques techniques</h3>
+
+<table>
+
+<tr>
+<th>Processeur</th>
+<td>Intel i7</td>
+</tr>
+
+<tr>
+<th>Mémoire RAM</th>
+<td>16 Go</td>
+</tr>
+
+<tr>
+<th>Stockage</th>
+<td>512 Go SSD</td>
+</tr>
+
+<tr>
+<th>Écran</th>
+<td>15.6 pouces</td>
+</tr>
+
+<tr>
+<th>Système</th>
+<td>Windows 11</td>
+</tr>
+
+</table>
+
+<!-- FORMULAIRE ACHAT -->
+
+<div class="purchase">
+
+<h3>Acheter ce produit</h3>
+
+<form>
+
+<label>Quantité</label>
+<input type="number" value="1">
+
+<label>Couleur</label>
+<select>
+<option>Noir</option>
+<option>Gris</option>
+<option>Argent</option>
+</select>
+
+<label>Taille écran</label>
+<select>
+<option>14 pouces</option>
+<option>15.6 pouces</option>
+<option>17 pouces</option>
+</select>
+
+<label>Options</label>
+<select>
+<option>Sacoche incluse</option>
+<option>Souris + Sacoche</option>
+<option>Pack complet</option>
+</select>
+
+<button>Ajouter au panier</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- TABS -->
+
+<section class="tabs">
+
+<a href="#description">Description</a>
+<a href="#specs">Spécifications</a>
+<a href="#avis">Avis</a>
+
+<div id="description">
+<h2>Description</h2>
+<p>
+Cet ordinateur portable est conçu pour les professionnels et les étudiants.
+Il offre des performances élevées et une excellente autonomie.
+</p>
+</div>
+
+<div id="specs">
+<h2>Spécifications</h2>
+<p>
+Processeur Intel i7, 16 Go RAM, stockage SSD rapide et écran haute résolution.
+</p>
+</div>
+
+<div id="avis">
+<h2>Avis Clients</h2>
+</div>
+
+</section>
+
+<!-- AVIS -->
+
+<section class="reviews">
+
+<div class="review">
+⭐⭐⭐⭐⭐ – Très performant et rapide.
+</div>
+
+<div class="review">
+⭐⭐⭐⭐ – Bon rapport qualité/prix.
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ – Idéal pour le travail et les études.
+</div>
+
+</section>
+
+<!-- PRODUITS SIMILAIRES -->
+
+<section class="similar">
+
+<h2>Produits similaires</h2>
+
+<div class="product-list">
+
+<div class="product-card">
+<h4>Laptop Air</h4>
+<a href="#">Voir le produit</a>
+</div>
+
+<div class="product-card">
+<h4>Notebook Pro</h4>
+<a href="#">Voir le produit</a>
+</div>
+
+<div class="product-card">
+<h4>UltraBook X</h4>
+<a href="#">Voir le produit</a>
+</div>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
